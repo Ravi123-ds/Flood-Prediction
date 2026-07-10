@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flood Prediction</title>
+</head>
+<body>
+
+<h1>Flood Prediction System</h1>
+
+<form action="/result" method="POST">
+
+<label>Temperature</label><br>
+<input type="number" step="any" name="Temp" required><br><br>
+
+<label>Humidity</label><br>
+<input type="number" step="any" name="Humidity" required><br><br>
+
+<label>Cloud Cover</label><br>
+<input type="number" step="any" name="CloudCover" required><br><br>
+
+<label>Annual Rainfall</label><br>
+<input type="number" step="any" name="ANNUAL" required><br><br>
+
+<label>Jan-Feb Rainfall</label><br>
+<input type="number" step="any" name="JanFeb" required><br><br>
+
+<label>Mar-May Rainfall</label><br>
+<input type="number" step="any" name="MarMay" required><br><br>
+
+<label>Jun-Sep Rainfall</label><br>
+<input type="number" step="any" name="JunSep" required><br><br>
+
+<label>Oct-Dec Rainfall</label><br>
+<input type="number" step="any" name="OctDec" required><br><br>
+
+<label>Average June Rainfall</label><br>
+<input type="number" step="any" name="avgjune" required><br><br>
+
+<label>Sub Basin Rainfall</label><br>
+<input type="number" step="any" name="sub" required><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
